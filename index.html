@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artist Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-black text-white font-serif">
+    <div class="min-h-screen">
+        <header class="text-center py-12">
+            <h1 class="text-4xl md:text-6xl font-light tracking-wide">Artist Portfolio</h1>
+            <p class="text-gray-400 mt-4 text-lg">Writer & Painter</p>
+        </header>
+
+        <nav class="text-center mb-16">
+            <button id="books-tab" class="mx-4 px-6 py-2 border-b-2 border-white text-xl transition-colors">Books</button>
+            <button id="paintings-tab" class="mx-4 px-6 py-2 border-b-2 border-transparent text-xl transition-colors hover:border-gray-400">Paintings</button>
+        </nav>
+
+        <main class="container mx-auto px-6 max-w-6xl">
+            <section id="books-section" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="book-item">
+                    <img src="https://via.placeholder.com/300x400/000000/ffffff?text=Book+1" alt="Book 1" class="w-full rounded shadow-lg hover:shadow-2xl transition-shadow">
+                    <h3 class="text-xl mt-4 font-light">Book Title One</h3>
+                    <p class="text-gray-400 mt-2">A brief description of the first book.</p>
+                </div>
+                <div class="book-item">
+                    <img src="https://via.placeholder.com/300x400/000000/ffffff?text=Book+2" alt="Book 2" class="w-full rounded shadow-lg hover:shadow-2xl transition-shadow">
+                    <h3 class="text-xl mt-4 font-light">Book Title Two</h3>
+                    <p class="text-gray-400 mt-2">A brief description of the second book.</p>
+                </div>
+                <div class="book-item">
+                    <img src="https://via.placeholder.com/300x400/000000/ffffff?text=Book+3" alt="Book 3" class="w-full rounded shadow-lg hover:shadow-2xl transition-shadow">
+                    <h3 class="text-xl mt-4 font-light">Book Title Three</h3>
+                    <p class="text-gray-400 mt-2">A brief description of the third book.</p>
+                </div>
+            </section>
+
+            <section id="paintings-section" class="hidden grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="painting-item">
+                    <img src="https://via.placeholder.com/400x300/000000/ffffff?text=Painting+1" alt="Painting 1" class="w-full rounded shadow-lg hover:shadow-2xl transition-shadow">
+                    <h3 class="text-xl mt-4 font-light">Painting Title One</h3>
+                    <p class="text-gray-400 mt-2">Description of the first painting.</p>
+                </div>
+                <div class="painting-item">
+                    <img src="https://via.placeholder.com/400x300/000000/ffffff?text=Painting+2" alt="Painting 2" class="w-full rounded shadow-lg hover:shadow-2xl transition-shadow">
+                    <h3 class="text-xl mt-4 font-light">Painting Title Two</h3>
+                    <p class="text-gray-400 mt-2">Description of the second painting.</p>
+                </div>
+                <div class="painting-item">
+                    <img src="https://via.placeholder.com/400x300/000000/ffffff?text=Painting+3" alt="Painting 3" class="w-full rounded shadow-lg hover:shadow-2xl transition-shadow">
+                    <h3 class="text-xl mt-4 font-light">Painting Title Three</h3>
+                    <p class="text-gray-400 mt-2">Description of the third painting.</p>
+                </div>
+            </section>
+        </main>
+
+        <footer class="text-center py-12 mt-16 border-t border-gray-800">
+            <p class="text-gray-400">&copy; 2024 Artist Portfolio. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

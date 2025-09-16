@@ -1,0 +1,51 @@
+body {
+    font-family: 'Georgia', serif;
+    background: linear-gradient(135deg, #000000 0%, #1a1a1a 100%);
+}
+
+.book-item img,
+.painting-item img {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.book-item:hover img,
+.painting-item:hover img {
+    transform: translateY(-2px);
+}
+
+nav button {
+    position: relative;
+    transition: all 0.3s ease;
+}
+
+nav button:hover {
+    color: #e5e5e5;
+}
+
+nav button.active {
+    border-color: #ffffff;
+}
+
+.fade-in {
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+main section {
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+main section.hidden {
+    opacity: 0;
+    transform: translateY(10px);
+}
